@@ -1,0 +1,17 @@
+.navbar { position: sticky; top: 0; z-index: 3; background: var(--cream); border-bottom: 1px solid var(--line); }
+.nav-inner { min-height: 5.05rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; flex-shrink: 0; }
+.brand strong, .brand small { display: block; line-height: 1.2; }
+.brand strong { font: 600 1.17rem/1.12 var(--display); }
+.brand small { margin-top: .16rem; font-size: .875rem; color: var(--muted); }
+.actual-logo { max-height: 3.6rem; max-width: 9rem; object-fit: contain; }
+#nav-menu { display: flex; align-items: center; gap: clamp(.55rem, 1.25vw, 1.25rem); }
+#nav-menu a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .9rem; }
+#nav-menu a:hover { color: var(--rose); text-decoration: underline; }
+.hamburger { display: none; }
+.cart-trigger { gap: .35rem; }
+#cart-count { min-width: 1.45rem; border-radius: 2rem; padding-inline: .15rem; background: var(--pink); }
+
+#nav-menu a[aria-current="page"] { color: var(--rose-dark); text-decoration: underline; text-underline-offset: .25em; }
+.menu-icon { width: .95rem; height: .7rem; border-block: 2px solid currentColor; position: relative; }
+.menu-icon::after { content: ""; position: absolute; inset: 50% 0 auto; border-top: 2px solid currentColor; transform: translateY(-50%); }

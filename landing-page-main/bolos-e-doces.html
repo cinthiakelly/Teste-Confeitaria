@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bolos personalizados, tortas, rocamboles e salgados artesanais em Barão de Cocais, MG. Consulte o cardápio e encomende pelo WhatsApp.">
+  <title>Bolos e Doces | Confeitaria da Márcia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/product.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/catalogo.js"></script>
+  <script defer src="js/navbar.js"></script>
+  <script defer src="js/personalizacao.js"></script>
+  <script defer src="js/encomendas.js"></script>
+  <script defer src="js/vitrine.js"></script>
+  <script defer src="js/form.js"></script>
+</head>
+<body>
+  <a class="skip" href="#home">Pular para o conteúdo</a>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html#home"><span><strong>Márcia Santos</strong><small>Doceria Artesanal</small></span></a>
+      <button class="hamburger quiet" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="menu-icon" aria-hidden="true"></span>Menu</button>
+      <nav id="nav-menu" aria-label="Navegação principal">
+        <a href="index.html#home">Início</a><a href="bolos-e-doces.html" aria-current="page">Bolos e Doces</a><a href="salgados.html">Salgados</a>
+        <a href="#bolo">Monte seu Bolo</a><a href="index.html#about">Nossa História</a><a href="index.html#contact">Contato</a>
+      </nav>
+      <button class="quiet cart-trigger" type="button" data-cart aria-label="Carrinho de encomendas">Carrinho <span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main id="home">
+    <section id="products" data-catalog="doces" class="section menu-section">
+      <div class="container">
+        <h1>Bolos e Doces</h1>
+        <p class="intro">Bolos personalizados, tortas e rocamboles para encomendar.</p>
+        <label class="search">Pesquisar no cardápio<input id="search" type="search" placeholder="Ex.: torta ou bento cake"></label>
+        <div id="filters" class="filters" role="group" aria-label="Filtrar por categoria"></div>
+        <p id="results" role="status"></p>
+        <div id="cake-catalog" hidden>
+          <div id="cake-price-grid" class="cake-price-grid"></div>
+          <aside class="cake-callout" aria-labelledby="cake-callout-title">
+            <div>
+              <h2 id="cake-callout-title">Gostou de algum dos nossos bolos? Personalize o seu!</h2>
+              <p>Escolha o formato, o tamanho, os recheios, as frutas e a decoração do seu bolo na nossa área de personalização.</p>
+            </div>
+            <a class="button primary" href="#bolo">Monte seu Bolo</a>
+          </aside>
+        </div>
+        <div id="products-grid" class="products-grid"></div>
+        <p class="notice">É OBRIGATÓRIA A DEVOLUÇÃO DAS TÁBUAS UTILIZADAS NOS BOLOS.</p>
+
+        <noscript>Ative o JavaScript para consultar o catálogo e montar sua encomenda ou entre em contato pelo WhatsApp.</noscript>
+      </div>
+    </section>
+    <section id="bolo" class="section">
+      <div class="container">
+        <h2>Monte seu Bolo</h2>
+        <p class="intro">Escolha os detalhes e envie sua combinação para pedir um orçamento.</p>
+        <p class="muted">Para bolos de dois ou mais andares, consulte o valor pelo WhatsApp. <a href="index.html#galeria">Veja as fotos dos bolos de andares</a>.</p>
+        <form data-cake-quote></form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner">
+    <a class="brand" href="index.html#home"><span><strong>Márcia Santos</strong><small>Doceria Artesanal</small></span></a>
+    <a href="index.html#galeria">Galeria</a><span>Barão de Cocais – MG</span>
+  </div></footer>
+  <a class="floating button" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="WhatsApp de demonstração">WhatsApp</a>
+  <div id="cart-feedback" class="feedback" role="status" aria-atomic="true"></div>
+  <dialog class="cart-drawer" id="cart-dialog" aria-labelledby="cart-title">
+    <form method="dialog" class="dialog-head"><h2 id="cart-title">Carrinho</h2><button class="quiet" autofocus>Fechar</button></form>
+    <section id="cart-products" aria-label="Produtos no carrinho">
+      <div id="cart-items"></div>
+      <p id="cart-total" class="estimate" role="status"></p>
+      <p id="cart-pending" class="price-confirmation" hidden>Preço final: a combinar.</p>
+      <div id="cart-product-actions" class="actions" hidden>
+        <button id="cart-continue" class="button primary" type="button">Preencher dados da encomenda</button>
+        <button id="cart-clear" class="quiet" type="button">Esvaziar carrinho</button>
+      </div>
+    </section>
+    <form id="cart-form" class="checkout-panel" hidden autocomplete="off">
+      <h3 id="checkout-details-title" tabindex="-1">Dados da Encomenda</h3>
+      <p class="muted">Os dados serão usados para contato e organização da retirada. Eles serão incluídos no rascunho do WhatsApp quando você solicitar a encomenda.</p>
+      <p class="muted">Campos com * são obrigatórios.</p>
+      <div class="form-grid">
+        <label>Nome completo do cliente *<input name="customer" required maxlength="100"></label>
+        <label>Telefone ou WhatsApp *<input name="phone" type="tel" inputmode="tel" required aria-describedby="checkout-phone-help"><small id="checkout-phone-help">Informe o DDD e o telefone.</small></label>
+      </div>
+      <fieldset class="checkout-pickup">
+        <legend>Quem vai buscar a encomenda? *</legend>
+        <div class="option-grid">
+          <label class="choice-card"><input type="radio" name="pickup" value="self" checked> Eu mesmo(a)</label>
+          <label class="choice-card"><input type="radio" name="pickup" value="other"> Outra pessoa</label>
+        </div>
+        <label id="checkout-pickup-name" hidden>Nome completo da pessoa que vai retirar a encomenda *<input name="pickupName" maxlength="100" disabled></label>
+      </fieldset>
+      <div class="form-grid">
+        <label>Data desejada para retirada *<input name="date" type="date" required></label>
+        <label>Horário desejado (opcional)<input name="time" type="time" aria-describedby="checkout-time-help"><small id="checkout-time-help">O horário depende da confirmação da confeitaria.</small></label>
+        <label class="wide">Observações adicionais (opcional)<textarea name="notes" rows="3" maxlength="600"></textarea></label>
+      </div>
+      <div class="actions checkout-actions">
+        <button id="checkout-back-products" class="quiet" type="button">Voltar aos produtos</button>
+        <button class="button primary" type="submit">Revisar encomenda</button>
+      </div>
+    </form>
+    <section id="checkout-review" class="checkout-panel" aria-labelledby="checkout-review-title" hidden>
+      <h3 id="checkout-review-title" tabindex="-1">Revise sua encomenda</h3>
+      <h4>Dados do cliente</h4>
+      <dl id="checkout-customer-summary"></dl>
+      <h4>Produtos</h4>
+      <ul id="checkout-product-summary"></ul>
+      <h4>Valores</h4>
+      <p id="checkout-value-summary" class="estimate"></p>
+      <p id="checkout-value-pending" class="muted" hidden>Há valores a confirmar com a confeitaria.</p>
+      <p class="muted">A confeitaria confirma o valor final, a data e a disponibilidade pelo WhatsApp.</p>
+      <div class="actions checkout-actions">
+        <button id="checkout-edit" class="quiet" type="button">Editar dados</button>
+        <button id="checkout-send" class="button primary" type="button">Solicitar encomenda pelo WhatsApp</button>
+      </div>
+    </section>
+  </dialog>
+</body>
+</html>
