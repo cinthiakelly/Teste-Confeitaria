@@ -50,7 +50,7 @@ for (const { id, title, photos } of gallery) {
   let remaining = photos.length;
   let loaded = 0;
   for (const [file, alt] of photos) {
-    const src = "assets/img/produtos/" + encodeURIComponent(file);
+    const src = "produtos/" + encodeURIComponent(file);
     const button = document.createElement("button");
     button.type = "button";
     button.className = "gallery-photo";

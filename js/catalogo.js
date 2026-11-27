@@ -45,18 +45,18 @@ const products = [
   { id: "pao-recheado", category: "paes", name: "Pão recheado", unit: "unidade", variants: sizes([["Frango", 15], ["Presunto e queijo", 15]]) },
 ];
 
-// Adicione fotos reais pelo identificador do produto. Ex.: "torta": { src: "assets/img/torta.webp", alt: "Descrição da foto real" }
+// Adicione fotos reais pelo identificador do produto. Ex.: "torta": { src: "produtos/torta.webp", alt: "Descrição da foto real" }
 const productPhotos = {
   "bolo-redondo": {
-    src: "assets/img/produtos/bolo%20redondo%20(2).jpeg",
-    alt: "Bolo redondo com decoração verde de safári e topo de zebra"
+    src: "produtos/bolo%20redondo.jpeg",
+    alt: "Bolo redondo de aniversário com decoração vermelha, amarela e verde"
   },
   "bolo-quadrado": {
-    src: "assets/img/produtos/bolo%20quadrado%20(2).jpeg",
+    src: "produtos/bolo%20quadrado%20(2).jpeg",
     alt: "Bolo quadrado com cobertura branca, detalhes rosa e topos de celebração"
   }
 };
-const productImagePath = "assets/img/produtos/";
+const productImagePath = "produtos/";
 const illustrativePhotos = {
   "bolo-quadrado": ["ilustracao-bolo-quadrado.jpg", "Bolo quadrado com cobertura clara"],
   "bolo-redondo": ["../banner-ilustrativo.jpg", "Bolo redondo rosa com morangos"],

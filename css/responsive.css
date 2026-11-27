@@ -9,7 +9,7 @@
 @media (max-width: 43rem) {
   .container { width: calc(100% - 2rem); }
   .hero-grid, .story, .cake-layout, .collection-grid { grid-template-columns: minmax(0,1fr); gap: .85rem; }
-  .hero-photo { border-radius: 1.2rem 1.2rem 2rem 1.2rem; margin-top: .35rem; }
+  .hero-photo { width: min(90%, 20rem); justify-self: center; border-radius: 1.2rem 1.2rem 2rem 1.2rem; margin-top: .35rem; }
   .hero-photo img { aspect-ratio: 1.53; }
   .summary { position: static; }
   .cake-layout > .summary { display: none; }

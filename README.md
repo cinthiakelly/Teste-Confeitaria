@@ -52,9 +52,9 @@ Quem já tem Python pode executar `python -m http.server 8000` nesta pasta e ace
 
 ## Fotos e logomarca
 
-O banner, os cartões dos bolos redondos e quadrados e a galeria usam fotos reais da confeitaria. As demais fotos de catálogo que são ilustrativas aparecem identificadas na interface. Os arquivos da vitrine e da galeria ficam em `assets/img/produtos/`.
+O banner, os cartões dos bolos redondos e quadrados e a galeria usam fotos reais da confeitaria. As demais fotos de catálogo que são ilustrativas aparecem identificadas na interface. Os arquivos da vitrine e da galeria ficam em `produtos/`.
 
-- Copie as imagens reais para `assets/img/`, de preferência em WebP ou JPEG.
+- Copie as imagens reais para `produtos/`, de preferência em WebP ou JPEG.
 - Informe o caminho da marca original na constante `originalLogo` de `js/navbar.js` para aplicá-la no cabeçalho, no rodapé e no banner.
 - Em `js/galeria.js`, preencha cada categoria com pares no formato `["arquivo.jpeg", "Descrição da foto"]`. Use o nome exato do arquivo, incluindo espaços e extensão. A galeria codifica os caminhos e permite ampliar cada foto.
 - Em `js/catalogo.js`, associe cada foto real ao identificador do cartão (por exemplo, `"bolo-redondo"`, `"torta"`, `"cento90"` e `"cento100"`) em `productPhotos` usando os mesmos campos `src` e `alt`.
@@ -62,7 +62,7 @@ O banner, os cartões dos bolos redondos e quadrados e a galeria usam fotos reai
 
 ## Publicar a versão escolar no GitHub Pages
 
-1. Crie um repositório público no GitHub e envie o conteúdo desta pasta para a raiz da branch `main`, incluindo o `LICENSE`, o `README.md` e as pastas `css/`, `js/` e `assets/`.
+1. Crie um repositório público no GitHub e envie o conteúdo desta pasta para a raiz da branch `main`, incluindo o `LICENSE`, o `README.md` e as pastas `css/`, `js/` e `produtos/`.
 2. Em **Settings → Pages**, escolha **Deploy from a branch**, selecione `main` e `/(root)` e salve.
 3. Depois da publicação, abra o endereço exibido em **Settings → Pages** e siga o roteiro acima para verificar o site na URL pública. [Documentação do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
